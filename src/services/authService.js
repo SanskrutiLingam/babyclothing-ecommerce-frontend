@@ -115,13 +115,13 @@ const login = async (email, password_hash) => {
  * @returns {void}
  */
 const logout = () => {
-  // `localStorage.removeItem()` removes a specific item from local storage by its key.
-  // This is how we log the user out: by deleting their authentication data.
-  // Why we use localStorage.removeItem:
-  // When the user logs out, we need to completely remove the token and user
-  // data from the browser's storage to prevent unauthorized access.
-  localStorage.removeItem("user");
-  localStorage.removeItem("accessToken");
+    // `localStorage.removeItem()` removes a specific item from local storage by its key.
+    // This is how we log the user out: by deleting their authentication data.
+    // Why we use localStorage.removeItem:
+    // When the user logs out, we need to completely remove the token and user
+    // data from the browser's storage to prevent unauthorized access.
+    localStorage.removeItem("user");
+    localStorage.removeItem("accessToken");
 };
 
 const authService = {
